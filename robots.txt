@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samirthakur8481-cell.github.io/Alfatihah-ad-agency-website/sitemap.xml
