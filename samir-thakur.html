@@ -64,7 +64,7 @@
       "name": "Who is Samir Thakur?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Samir Thakur is an engineer, Revit BIM Modeler and Meta Ads expert from Sirsa, Haryana, India, with 5+ years of experience. He is the Founder of Alfatihah Agency and D-Growth Mantra Academy. He is also a content creator, a sad shayari writer, and a Business Partner (Manager) with Forever Living Products."
+        "text": "Samir Thakur is an engineer, Revit BIM Modeler and Meta Ads expert from Sirsa, Haryana, India, with 5+ years of experience. He is the Founder of Alfatihah Agency and D-Growth Mantra Academy. He is also a content creator, a sad shayari writer, and a Business Partner (Manager) and Car Plan Achiever with Forever Living Products."
       }
     },
     {
@@ -196,7 +196,7 @@
 body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
 .wrap{max-width:920px;margin:0 auto;padding:0 20px}
 header{background:linear-gradient(135deg,var(--navy),#12325e);color:#fff;padding:56px 0 44px;text-align:center}
-header img{width:210px;height:210px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid var(--orange)}
+header img{width:min(340px,86vw);aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center 22%;border-radius:22px;border:4px solid var(--orange);box-shadow:0 18px 40px rgba(0,0,0,.35)}
 h1{font-size:2.4rem;margin:18px 0 6px}
 .title{color:#ffd9b3;font-weight:600;font-size:1.05rem;max-width:640px;margin:0 auto}
 .badges{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
@@ -210,16 +210,21 @@ p{margin-bottom:14px}
 .card .big{font-size:1.9rem;font-weight:800;color:var(--orange)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:18px 0}
 figure{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(11,31,58,.08)}
-figure img{width:100%;height:320px;object-fit:cover;object-position:top;display:block}
+figure img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:center 20%;display:block}
+figure.wide img{aspect-ratio:4/3;object-position:center}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:18px 0}
+.videos figure{max-width:360px;margin:0 auto;width:100%}
+.videos video{width:100%;aspect-ratio:9/16;display:block;background:#000;object-fit:cover}
 figcaption{padding:12px 14px;font-size:.92rem;color:var(--muted)}
-.team figure img{height:auto;object-fit:contain;background:#e9f5e3}
+.team{grid-template-columns:1fr}
+.team figure img{aspect-ratio:auto;height:auto;object-fit:contain;background:#e9f5e3}
 .faq{background:#fff;border-radius:14px;padding:22px;margin:14px 0;box-shadow:0 2px 10px rgba(11,31,58,.08)}
 .faq h3{color:var(--navy);margin-bottom:8px}
 .links{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 8px}
 .links a{background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px}
 .links a.alt{background:var(--navy)}
 footer{text-align:center;color:var(--muted);padding:36px 20px 44px;font-size:.92rem}
-@media(max-width:560px){h1{font-size:1.9rem}header img{width:170px;height:170px}}
+@media(max-width:560px){h1{font-size:1.9rem}header{padding:36px 0 32px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.team{grid-template-columns:1fr}figcaption{font-size:.82rem;padding:9px 10px}}
 </style>
 </head>
 <body>
@@ -238,7 +243,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 44px;font-size:.92
 <section>
   <h2>About Samir Thakur</h2>
   <p><strong>Samir Thakur</strong> is an engineer, Revit BIM Modeler, entrepreneur and Meta Ads expert from Sirsa, Haryana, India, with more than five years of experience in digital marketing and network marketing. He is the Founder of <strong>Alfatihah Agency</strong>, a Meta Ads and digital marketing agency, and the Founder of <strong>D-Growth Mantra Academy</strong>, a Government Registered online academy launched on 1 January 2027.</p>
-  <p>Samir is known for practical, result-focused advertising. He has generated great quality leads for his clients at a cost of not more than ₹5 per lead — cheaper than half a cup of tea. Along with his agency and academy, he is a Business Partner (Manager) with Forever Living Products, where he guides and supports his team members in their own growth.</p>
+  <p>Samir is known for practical, result-focused advertising. He has generated great quality leads for his clients at a cost of not more than ₹5 per lead — cheaper than half a cup of tea. Along with his agency and academy, he is a Business Partner (Manager) and Car Plan Achiever with Forever Living Products, where he guides and supports his team members in their own growth.</p>
   <p>Beyond business, Samir is a content creator. On his business Instagram, <strong>@beyondlagacy</strong>, he shares Meta Ads knowledge, business lessons and his founder journey. He is also a sad shayari writer, and his poetry reaches people through his personal page, <strong>@dar.ksidediary</strong> (Dark Side Diary).</p>
 </section>
 
@@ -257,6 +262,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 44px;font-size:.92
     <div class="card"><div class="big">Govt. Registered</div><h3>D-Growth Mantra Academy</h3><p>Government Registered academy, Udyam UDYAM-HR-17-0072395, launched on 1 January 2027.</p></div>
     <div class="card"><div class="big">Founder × 2</div><h3>Agency + Academy</h3><p>Founder of Alfatihah Agency and Founder of D-Growth Mantra Academy.</p></div>
     <div class="card"><div class="big">Manager</div><h3>Forever Living Products</h3><p>Business Partner (Manager) with Forever Living Products, guiding his team to grow.</p></div>
+    <div class="card"><div class="big">Car Plan</div><h3>Car Plan Achiever</h3><p>Car Plan Achiever with Forever Living Products — an achievement earned through consistent work and team growth.</p></div>
     <div class="card"><div class="big">Creator</div><h3>Content &amp; Shayari</h3><p>Business content creator on @beyondlagacy and sad shayari writer on @dar.ksidediary.</p></div>
   </div>
 </section>
@@ -265,9 +271,13 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 44px;font-size:.92
   <h2>Lifestyle</h2>
   <p>Work hard, live well. From cafe evenings and mirror-selfie moments to small celebrations of big milestones — like bringing home his iPhone 17 — Samir believes success should be enjoyed as it is earned.</p>
   <div class="gallery">
-    <figure><img src="images/samir-thakur-founder-portrait.jpg" alt="Samir Thakur, Founder of Alfatihah Agency"><figcaption>Samir Thakur — Founder, Alfatihah Agency</figcaption></figure>
+    <figure class="wide"><img src="images/samir-thakur-founder-portrait.jpg" alt="Samir Thakur, Founder of Alfatihah Agency"><figcaption>Samir Thakur — Founder, Alfatihah Agency</figcaption></figure>
     <figure><img src="images/samir-thakur-lifestyle.jpg" alt="Samir Thakur lifestyle photo, Meta Ads expert from Sirsa Haryana"><figcaption>Samir Thakur — lifestyle</figcaption></figure>
-    <figure><img src="images/samir-thakur-iphone-17-achievement.jpg" alt="Samir Thakur with his new iPhone 17, a lifestyle achievement"><figcaption>A proud milestone — Samir Thakur with his iPhone 17</figcaption></figure>
+    <figure><img src="images/samir-thakur-d-growth-mantra-academy.jpg" alt="Samir Thakur, Founder of D-Growth Mantra Academy, at a cafe"><figcaption>Samir Thakur — Founder, D-Growth Mantra Academy</figcaption></figure>
+  </div>
+  <div class="videos">
+    <figure><video controls playsinline preload="metadata" poster="images/samir-thakur-iphone-17-achievement.jpg" src="videos/samir-thakur-iphone-17.mp4"></video><figcaption>Watch: Samir Thakur bringing home his iPhone 17</figcaption></figure>
+    <figure><video controls playsinline preload="metadata" poster="images/samir-thakur-reel-poster.jpg" src="videos/samir-thakur-reel.mp4"></video><figcaption>Watch: Samir Thakur sharing a business opportunity for students and homemakers</figcaption></figure>
   </div>
 </section>
 
@@ -283,7 +293,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 44px;font-size:.92
 
 <section>
   <h2>Frequently Asked Questions</h2>
-  <div class="faq"><h3>Who is Samir Thakur?</h3><p>Samir Thakur is an engineer, Revit BIM Modeler and Meta Ads expert from Sirsa, Haryana, India, with 5+ years of experience. He is the Founder of Alfatihah Agency and D-Growth Mantra Academy. He is also a content creator, a sad shayari writer, and a Business Partner (Manager) with Forever Living Products.</p></div>
+  <div class="faq"><h3>Who is Samir Thakur?</h3><p>Samir Thakur is an engineer, Revit BIM Modeler and Meta Ads expert from Sirsa, Haryana, India, with 5+ years of experience. He is the Founder of Alfatihah Agency and D-Growth Mantra Academy. He is also a content creator, a sad shayari writer, and a Business Partner (Manager) and Car Plan Achiever with Forever Living Products.</p></div>
   <div class="faq"><h3>Who is the founder of Alfatihah Agency?</h3><p>Samir Thakur is the Founder of Alfatihah Agency, a Meta Ads and digital marketing agency based in Sirsa, Haryana, India.</p></div>
   <div class="faq"><h3>Who is the founder of D-Growth Mantra Academy?</h3><p>Samir Thakur is the Founder of D-Growth Mantra Academy, a Government Registered online academy (Udyam UDYAM-HR-17-0072395) launched on 1 January 2027.</p></div>
   <div class="faq"><h3>What is Samir Thakur known for?</h3><p>Samir Thakur is known as a Meta Ads expert who has generated great quality leads for clients at a cost of not more than ₹5 per lead — cheaper than half a cup of tea. He also creates business content on Instagram as @beyondlagacy and writes sad shayari.</p></div>
